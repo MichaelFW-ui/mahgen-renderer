@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-This plugin is licensed under MIT. See `LICENSE`.
+This plugin is licensed under [MITNC-1.0](LICENSE).
 
 ## Furigana Feature Inspiration
 
